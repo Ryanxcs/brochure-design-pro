@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "name": "示例品牌图录",
+  "page_width_mm": 210,
+  "page_height_mm": 297,
+  "bleed_mm": 3,
+  "gutter_mm": 8,
+  "binding": "saddle",
+  "fonts": {
+    "title": "Microsoft YaHei",
+    "body": "Microsoft YaHei",
+    "display": "Arial"
+  },
+  "colors": {
+    "accent": [100, 18, 43, 29],
+    "light": [19, 2, 6, 4],
+    "tone": [26, 10, 28, 9]
+  },
+  "pages": [
+    {
+      "id": "A03",
+      "name": "企业介绍",
+      "text": {
+        "section": "品牌图录",
+        "title": "关于我们",
+        "profile": "此处放入企业正式介绍。示例文字用于验证替换、字级和段落框。",
+        "metric": "",
+        "source": "这里填写核准数据和口径",
+        "folio1": "02"
+      }
+    },
+    {
+      "id": "B01",
+      "name": "环境跨页",
+      "text": {
+        "title": "工作现场",
+        "intro": "此处填写已确认的现场介绍。",
+        "credit": "照片来源 / 拍摄日期",
+        "folio1": "04",
+        "folio2": "05"
+      }
+    },
+    {
+      "id": "F01",
+      "name": "章节过渡",
+      "text": {
+        "section": "第二章",
+        "title": "产品与应用",
+        "intro": "此处填写章节的阅读引导。",
+        "folio1": "06"
+      }
+    }
+  ]
+}

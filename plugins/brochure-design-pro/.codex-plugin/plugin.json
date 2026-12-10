@@ -1,0 +1,31 @@
+{
+  "interface": {
+    "displayName": "Brochure Design Pro",
+    "shortDescription": "72 套画册母版与 CDR 排版",
+    "longDescription": "调用 72 类商业画册组件，完成视觉策划、跨页编排、结构化排版与印前核查。Windows 工具在本地运行 CorelDRAW。",
+    "developerName": "Brochure Design Pro",
+    "category": "Productivity",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "根据我上传的资料规划一本画册，按组件编号输出逐页方案。",
+      "为一份工业制造画册做 L3 视觉提案和跨页排版 JSON。",
+      "按编号调用 B01、C01 和 D07，给出本地 CDR 生成方式。"
+    ],
+    "capabilities": []
+  },
+  "name": "brochure-design-pro",
+  "version": "3.0.1",
+  "description": "商业画册 SOP、动态跨页排版规则与 CorelDRAW X8 母版生成工具。",
+  "author": {
+    "name": "Brochure Design Pro"
+  },
+  "keywords": [
+    "画册",
+    "CorelDRAW",
+    "跨页",
+    "DTP",
+    "brochure"
+  ],
+  "skills": "./skills"
+}
